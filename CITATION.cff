@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Cite the relevant preprint below and include the theorem or section number. For Volume I, identify the individual paper within the collection."
-title: "Absolute Shtukas over Spec ℤ, Volumes I–V"
+title: "Absolute Shtukas over Spec ℤ, Volumes I–VI"
 authors:
   - family-names: Forristal
     given-names: Jarad
@@ -17,7 +17,7 @@ keywords:
   - Lean 4
 preferred-citation:
   type: website
-  title: "Absolute Shtukas over Spec ℤ, Volumes I–V"
+  title: "Absolute Shtukas over Spec ℤ, Volumes I–VI"
   authors:
     - family-names: Forristal
       given-names: Jarad
@@ -68,3 +68,11 @@ references:
     year: 2026
     version: "1.0"
     url: "https://converge.fast/research/absolute-shtukas/geometry-beneath-arithmetic/"
+  - type: unpublished
+    title: "Absolute Shtukas, Vol. 6: The Intrinsic & The Great Crested Shtuka"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    url: "https://github.com/jaradfor/absolute-shtukas/blob/main/volume-vi/README.md"

@@ -1,10 +1,18 @@
 # Absolute Shtukas over Spec ℤ
 
-**Jarad Forristal · Research preprints · Volumes I–V**
+**Jarad Forristal · Research preprints · Volumes I–VI**
 
-Can one continuous motion recover a different arithmetic operation at every prime? In characteristic 2, Frobenius squares. In characteristic 3, it cubes. These five preprints propose a geometry in which the same flow returns by Frobenius at each prime *p* after exactly log *p* units of time.
+Can one continuous motion recover a different arithmetic operation at every prime? In characteristic 2, Frobenius squares. In characteristic 3, it cubes. These six preprints propose a geometry in which the same flow returns by Frobenius at each prime *p* after exactly log *p* units of time.
 
-[Explore the series][series] · [Read the six-page overview][v-short] · [Check the proof status][proofs]
+[Read Volume VI][vi-short] · [Explore the series][series] · [Read the six-page overview][v-short] · [Check the proof status][proofs]
+
+## Volume VI · The Intrinsic & The Great Crested Shtuka
+
+Two genus-two curves over 𝔽₁₇ have the same zeta function and isomorphic Jacobian groups over every finite extension. Why can we still tell them apart? We can match the restriction maps or the norm maps separately, but no single choice matches both. Of sixteen pointed double covers on each curve, **eight on the first and none on the second** have nonzero trace cube. [Read the §24.5 results.][vi-trace]
+
+The volume constructs the Great Crested Shtuka using two ordered integral frames and specialization at the real place. **Theorem C** gives a test for effective descent in the stationary mixed category. For finite étale covers under the hypotheses of §24.3, wild inertia must fix a sheet at each geometric boundary point. This condition also suffices. The sheet can vary from point to point.
+
+The comparison in arbitrary dimension uses the external resolution theorem in Chapter 13. Recovering the entire system from one absolutely 1-étale space and ring line remains open. [See the results and hypotheses.][vi-short]
 
 ## Absolute shtukas and integral Frobenius
 
@@ -19,9 +27,9 @@ Volume II takes two routes to the answer. The first moves sections through one r
 - **How far can the construction reach?** Theorem A proposes a strong symmetric monoidal realization of all motivic spectra over Spec ℤ[1/N] in homological variance. The enlarged coefficients depend on the motivic source. [Read Theorem A.][theorem-a]
 - **Can multiplication and distance recover addition?** Theorem B proposes a counterexample to Peter Scholze’s Conjecture 13.7. For each prime, the paper describes a family of marked ultrametric monoids satisfying the six conditions in Lecture XIII that admits no compatible addition even locally. The argument depends on the paper’s disk and moduli conventions. [Inspect the hypotheses.][theorem-b]
 
-## Read and cite the five volumes
+## Read and cite the six volumes
 
-Each title opens the volume’s results, abstract and verification notes. The ZIPs include TeX sources, verification code and replay instructions.
+The ZIPs for Volumes I–V include TeX sources, verification code and replay instructions.
 
 | Volume | Preprint | Reading guide and manuscript | Sources | Citation |
 | --- | --- | --- | --- | --- |
@@ -30,8 +38,9 @@ Each title opens the volume’s results, abstract and verification notes. The ZI
 | III | [The Integral Geometry of Motives][iii] | [Short paper][iii-short] · [Full PDF][iii-pdf] | [ZIP][iii-zip] | [DOI][iii-doi] |
 | IV | [The Arithmetic of Bad Reduction][iv] | [Short paper][iv-short] · [Full PDF][iv-pdf] | [ZIP][iv-zip] | [DOI][iv-doi] |
 | V | [The Geometry Beneath Arithmetic][v] | [Short paper][v-short] · [Full PDF][v-pdf] | [ZIP][v-zip] | [Standalone v1.0][v] |
+| VI | [The Intrinsic & The Great Crested Shtuka][vi-short] | [Results][vi-short] · [Trace powers][vi-trace] | — | [v1.0](CITATION.cff) |
 
-When citing a specific result, include the volume, version and theorem or section number. Volume I’s DOI identifies collection v1.3. Its lead manuscript is *Arithmetic descent and Frobenius time*. The [citation file](CITATION.cff) lists all five works.
+When citing a specific result, include the volume, version and theorem or section number. Volume I’s DOI identifies collection v1.3. Its lead manuscript is *Arithmetic descent and Frobenius time*. The [citation file](CITATION.cff) lists all six works.
 
 ## Four calculations to try
 
@@ -46,7 +55,7 @@ The rank experiment uses an auxiliary cyclic permutation. Frobenius automaticall
 
 ## Verify the downloads
 
-[SHA256SUMS](SHA256SUMS) lists the five full manuscripts, five companion PDFs and five source archives for this release. Run the following command from a checkout with Python 3 and curl. It compares the published files against those checksums without saving or executing the downloads.
+[SHA256SUMS](SHA256SUMS) lists the 15 downloads for Volumes I–V. Run the following command from a checkout with Python 3 and curl. It streams Volumes I–V from converge.fast.
 
 ```sh
 python3 verify.py
@@ -64,13 +73,15 @@ The program compares conductors 26 and 52 with labels 1 and 5. Through 4,096, al
 
 ## What Lean verifies
 
-Each source archive includes a `CHECKS.md` with the toolchain, assumptions and replay steps for that volume. The reported checks include the following.
+For Volumes I–V, each source archive includes a `CHECKS.md` with the toolchain, assumptions and replay steps for that volume. The reported checks include the following.
 
 - **Volume I** checks algebraic steps such as projector lifting and splitting images and kernels.
 - **Volume II** reports that all 81 modules in the framed proof passed Lean kernel replay. The axiom audit covered 1,500 declarations including generated auxiliaries. The proofs cover Gauss descent on the stated systems and strict shrinking on the static, globally framed first wall.
 - **Volume III** derives the two 5-torsion counts from hypotheses on the groups and comparison maps.
 - **Volume IV** supplies 75 named theorems in 12 Mathlib modules. Separate numerical programs check the permutation examples and local distinction.
 - **Volume V** checks that the stated finite comparison data rule out a cover. The manuscript supplies the geometric family and the comparison with those data.
+
+For Volume VI, see the [scope and verification notes][vi-checks]. The arithmetic results of §24.5 stand separately from the categorical comparisons, which require the additional hypotheses of Proposition 8.
 
 The central geometric arguments are written proofs awaiting independent human review. OpenAI ChatGPT agents assisted extensively with conjectures, proofs, writing, code and review. For a specific claim, the [verification notes][proofs] describe where the formal proofs end and the geometric arguments begin.
 
@@ -108,3 +119,7 @@ The central geometric arguments are written proofs awaiting independent human re
 [torsion]: https://converge.fast/research/absolute-shtukas/integral-geometry-of-motives/Results.pdf#page=3
 [fields]: https://converge.fast/research/absolute-shtukas/arithmetic-of-bad-reduction/Results.pdf#page=4
 [surface]: https://converge.fast/research/absolute-shtukas/geometry-beneath-arithmetic/#surface-test
+
+[vi-short]: volume-vi/README.md
+[vi-trace]: volume-vi/README.md#trace-powers-and-finite-jacobians
+[vi-checks]: volume-vi/README.md#scope-and-verification
