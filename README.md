@@ -34,4 +34,4 @@ Run `python3 verify.py` with Python 3 and curl for the mirrored files in [SHA256
 
 ## Verification and authorship
 
-[CHECKS.md](CHECKS.md) separates Lean results under stated assumptions, arithmetic computations and written geometric arguments. Jarad Forristal directed this research. OpenAI ChatGPT and Codex contributed extensively to conjectures, proofs, code, writing and internal checks across the programme. The results are proposed proofs awaiting independent human verification.
+[CHECKS.md](CHECKS.md) separates Lean results under stated assumptions, arithmetic computations and written geometric arguments. Jarad Forristal develops the mathematics and contributes directly to the proofs. He uses Codex chiefly to check arguments, look for counterexamples and construct examples that stress-test claims. AI assistance also contributed to some arguments, calculations and drafts. The preprints await independent human review.
