@@ -1,28 +1,11 @@
 cff-version: 1.2.0
-message: "Cite the relevant preprint below and include the theorem or section number. For Volume I, identify the individual paper within the collection."
-title: "Absolute Shtukas over Spec ℤ, Volumes I–VI"
+message: "Cite the individual Zenodo preprint, version and theorem number. The references identify the deposited editions."
+title: "Absolute Shtukas over Spec ℤ, Volumes I–VII"
 authors:
   - family-names: Forristal
     given-names: Jarad
 url: "https://converge.fast/research/absolute-shtukas/"
 repository-code: "https://github.com/jaradfor/absolute-shtukas"
-keywords:
-  - absolute shtukas
-  - arithmetic geometry
-  - Frobenius
-  - integral p-adic Hodge theory
-  - prismatic cohomology
-  - motivic realization
-  - elliptic curves
-  - Lean 4
-preferred-citation:
-  type: website
-  title: "Absolute Shtukas over Spec ℤ, Volumes I–VI"
-  authors:
-    - family-names: Forristal
-      given-names: Jarad
-  year: 2026
-  url: "https://converge.fast/research/absolute-shtukas/"
 references:
   - type: unpublished
     title: "Absolute Shtukas over Spec ℤ: A Proposed Geometric Construction"
@@ -67,12 +50,23 @@ references:
         given-names: Jarad
     year: 2026
     version: "1.0"
+    doi: "10.5281/zenodo.25641610"
     url: "https://converge.fast/research/absolute-shtukas/geometry-beneath-arithmetic/"
   - type: unpublished
-    title: "Absolute Shtukas, Vol. 6: The Intrinsic & The Great Crested Shtuka"
+    title: "Absolute Shtukas, Vol. 6: The Intrinsic"
     authors:
       - family-names: Forristal
         given-names: Jarad
     year: 2026
     version: "1.0"
-    url: "https://github.com/jaradfor/absolute-shtukas/blob/main/volume-vi/README.md"
+    doi: "10.5281/zenodo.25675290"
+    url: "https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/"
+  - type: unpublished
+    title: "Absolute Shtukas, Vol. 7: Complete Intrinsic Integral Realization"
+    authors:
+      - family-names: Forristal
+        given-names: Jarad
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25731055"
+    url: "https://converge.fast/research/absolute-shtukas/complete-intrinsic-integral-realization/"

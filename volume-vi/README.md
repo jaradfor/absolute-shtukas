@@ -32,3 +32,7 @@ The trace square gives a complementary reconstruction result. Take a smooth prop
 The arithmetic proofs are in §24.5. Extending the comparison to the two closed categories and the enlarged spectral transpose requires the extra inputs of Proposition 8. The motivic realization applies to all motivic spectra but can send nonzero compact objects to zero. Reconstruction from a single absolutely 1-étale space and ring line remains open.
 
 This page summarizes the preprint. Internal checks and AI-assisted review leave the geometric arguments open to independent human review.
+
+## Deposited edition
+
+[PDF](https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/Absolute-Shtukas-VI.pdf) · [Guide](https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/Results.pdf) · [Sources](https://doi.org/10.5281/zenodo.25675290) · [Supplement](https://converge.fast/research/absolute-shtukas/intrinsic-great-crested-shtuka/Trace-powers.pdf) · [DOI](https://doi.org/10.5281/zenodo.25675290) · [Verification](../CHECKS.md)

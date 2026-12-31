@@ -1,22 +1,25 @@
-"""Stream the published I–V files and compare them with the repository's SHA-256 list."""
+"""Verify website mirrors or check an offline copy supplied as the first argument."""
 from hashlib import sha256
 from pathlib import Path
 from subprocess import PIPE, Popen
-
-BASE = "https://converge.fast/research/absolute-shtukas/"
-manifest = Path(__file__).with_name("SHA256SUMS")
-failures = []
-for line in manifest.read_text(encoding="utf-8").splitlines():
-    expected, path = line.split("  ", 1)
-    digest = sha256()
-    with Popen(["curl", "--fail", "--silent", "--show-error", "--max-time", "90",
-                "--url", BASE + path], stdout=PIPE) as response:
-        for block in iter(lambda: response.stdout.read(1024 * 128), b""):
-            digest.update(block)
-    if response.returncode or digest.hexdigest() != expected:
-        print("Check failed", path)
-        failures.append(path)
+import argparse
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument("directory",type=Path,nargs="?")
+directory=parser.parse_args().directory
+base="https://converge.fast/research/absolute-shtukas/"
+for line in Path(__file__).with_name("SHA256SUMS").read_text().splitlines():
+    expected,path=line.split("  ",1)
+    if Path(path).is_absolute() or ".." in Path(path).parts:
+        raise SystemExit("Unexpected path")
+    digest=sha256()
+    if directory:
+        digest.update((directory/path).read_bytes())
     else:
-        print("OK", path)
-if failures:
-    raise SystemExit(f"{len(failures)} files unavailable or changed")
+        with Popen(["curl","-fsS","--max-time","90","--url",base+path],stdout=PIPE) as response:
+            for block in iter(lambda:response.stdout.read(131072),b""):
+                digest.update(block)
+        if response.returncode:
+            raise SystemExit("Download failed for "+path)
+    if digest.hexdigest()!=expected:
+        raise SystemExit("Hash mismatch for "+path)
+    print("OK",path)
