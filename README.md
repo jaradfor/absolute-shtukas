@@ -34,7 +34,7 @@ Run `python3 verify.py` with Python 3 and curl for the mirrored files in [SHA256
 
 ## Comparison of shtukas
 
-| Ingredient | **Absolute Shtukas** | ShtukasOverIntegers | Grand.Sht | ShtukaOf | ArthurParameters |
+| Ingredient | **Our Shtuka** | ShtukasOverIntegers | Grand.Sht | ShtukaOf | ArthurParameters |
 |:---|:---:|:---:|:---:|:---:|:---:|
 | Legs | 🟡 / ✅ | 🟡 | 🟡 | ❌ | ❌ |
 | Vector bundle | ✅ | 🟡 | ❌ | 🟡 | 🟡 |
