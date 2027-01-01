@@ -18,7 +18,7 @@ d=\sum_{j=0}^{p-1}[t]^j,\qquad
 d_i=F^i(d),\qquad (d_i)=\ker(\theta\circ F^{-i}).
 $$
 
-In particular $A/(d)\simeq O$ by the prescribed evaluation. The ideal is independent of the choice of roots. On $\operatorname{Spec} A$, the comparison from the Frobenius pullback of the free line has coefficient $d_i$. Its restriction to an open is an isomorphism exactly when the open misses the image of $\operatorname{Spec} O$ under the corresponding closed immersion. These are translates of one marking.
+In particular $A/(d)\simeq O$ by the prescribed evaluation. The ideal is independent of the choice of roots. On $\mathrm{Spec} A$, the comparison from the Frobenius pullback of the free line has coefficient $d_i$. Its restriction to an open is an isomorphism exactly when the open misses the image of $\mathrm{Spec} O$ under the corresponding closed immersion. These are translates of one marking.
 
 ## Where to check each claim
 
@@ -37,7 +37,7 @@ Names are relative to `Absolute.Verified`. Matching the written construction to 
 
 [Scholze and Weinstein, Definition 11.1.1](https://www.math.uni-bonn.de/people/scholze/Berkeley.pdf#page=100) uses maps to a fixed curve. [Definition 11.4.1](https://www.math.uni-bonn.de/people/scholze/Berkeley.pdf#page=106) uses maps to $\mathrm{Spd}\,\mathbb Z_p$. [Proposition 11.3.1](https://www.math.uni-bonn.de/people/scholze/Berkeley.pdf#page=104) relates these to untilts and sections on diamonds. [Volume II §16](https://converge.fast/research/absolute-shtukas/arithmetic-geometry-of-time/zenodo-25623195-Absolute-Shtukas-II.pdf#page=48) specifies this latter marking and its graph. Its [mixed-characteristic example](https://converge.fast/research/absolute-shtukas/arithmetic-geometry-of-time/zenodo-25623195-Absolute-Shtukas-II.pdf#page=49) uses the same free line and multiplier.
 
-The Lean calculation gives the integral ideal and affine closed immersion. It supplies no map to a fixed curve. The analytic graph, descent over arbitrary perfectoid tests, the global construction over $\operatorname{Spec}\mathbb Z$, unframed moduli and higher cohomology remain outside the theorem. The auxiliary result `Tate.no_scheme_projection` only rules out scheme maps **from** this Witt chart to an affine characteristic-$p$ base.
+The Lean calculation gives the integral ideal and affine closed immersion. It supplies no map to a fixed curve. The analytic graph, descent over arbitrary perfectoid tests, the global construction over $\mathrm{Spec}\mathbb Z$, unframed moduli and higher cohomology remain outside the theorem. The auxiliary result `Tate.no_scheme_projection` only rules out scheme maps **from** this Witt chart to an affine characteristic-$p$ base.
 
 ## Replay
 
